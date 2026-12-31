@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.next/
+vendor/
+__pycache__/
+.venv/
+*.log
+*.db
+.env
+.env.*
+!.env.example
+.DS_Store
